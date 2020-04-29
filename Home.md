@@ -1,3 +1,3 @@
-[点我支付](https://www.alipay.com/?appId=09999988&actionType=toAccount&goBack=NO&amount=1000.00&userId=2088732557383155&memo=101869021364)
+[点我支付](https://www.alipay.com/?appId=20000116&actionType=toAccount&loginId=y0v669@163.com)
 
 [test](http://www.baidu.com/)
